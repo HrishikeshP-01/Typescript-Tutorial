@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "typescript": "^5.9.3"
+  },
+  "name": "ts_tutorial",
+  "version": "1.0.0",
+  "main": "index.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev":  "tsc && node test_setup.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
